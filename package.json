@@ -1,0 +1,20 @@
+{
+  "name": "arena-gg-fullstack",
+  "version": "3.0.0",
+  "description": "ARENA GG - Projeto Integrador full stack",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node --watch server.js",
+    "migrate:postgres": "node scripts/migrate-sqlite-to-postgres.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=20 <25"
+  },
+  "dependencies": {
+    "better-sqlite3": "^12.11.1",
+    "express": "^5.1.0",
+    "pg": "^8.23.1"
+  }
+}

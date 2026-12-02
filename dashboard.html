@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050509">
+  <title>Painel • ARENA GG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="header">
+      <a class="logo" href="index.html">
+        <div class="logo-icon">◉</div>
+        <div class="logo-name">ARENA <span>GG</span></div>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="index.html">Site</a>
+        <a class="active" href="dashboard.html">Painel</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page dashboard-page">
+        <div class="container">
+          <div class="dashboard-heading">
+            <div>
+              <div class="kicker">ADMINISTRAÇÃO</div>
+              <h1>Painel da Arena</h1>
+              <p class="lead">Acompanhe os dados enviados pelos formulários e exporte os resultados para CSV.</p>
+            </div>
+            <button class="btn btn-outline" id="refresh-dashboard" type="button">ATUALIZAR DADOS</button>
+          </div>
+
+          <div class="stats dashboard-stats" aria-label="Resumo">
+            <div class="stat"><strong data-stat="events">—</strong><span>Eventos</span></div>
+            <div class="stat"><strong data-stat="teams">—</strong><span>Times</span></div>
+            <div class="stat"><strong data-stat="players">—</strong><span>Jogadores inscritos</span></div>
+            <div class="stat"><strong data-stat="registrations">—</strong><span>Inscrições</span></div>
+          </div>
+
+          <p class="dashboard-status" id="dashboard-status" role="status" aria-live="polite"></p>
+
+          <section class="dashboard-section" aria-labelledby="registrations-heading">
+            <div class="dashboard-section-heading">
+              <div>
+                <div class="kicker">BANCO DE DADOS</div>
+                <h2 id="registrations-heading">Inscrições recebidas</h2>
+              </div>
+              <div class="dashboard-actions">
+                <label class="sr-only" for="registration-search">Buscar inscrições</label>
+                <input class="dashboard-search" id="registration-search" type="search" placeholder="Buscar inscrições">
+                <button class="btn btn-outline" id="export-registrations" type="button">EXPORTAR CSV</button>
+              </div>
+            </div>
+            <div class="card dashboard-table-wrap">
+              <table class="dashboard-table" id="registrations-table">
+                <thead>
+                  <tr>
+                    <th>Nome</th><th>E-mail</th><th>Equipe</th><th>Campeonato</th>
+                    <th>Jogadores</th><th>Discord</th><th>Data</th>
+                  </tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </section>
+
+          <section class="dashboard-section" aria-labelledby="messages-heading">
+            <div class="dashboard-section-heading">
+              <div>
+                <div class="kicker">CONTATO</div>
+                <h2 id="messages-heading">Mensagens recebidas</h2>
+              </div>
+              <div class="dashboard-actions">
+                <label class="sr-only" for="message-search">Buscar mensagens</label>
+                <input class="dashboard-search" id="message-search" type="search" placeholder="Buscar mensagens">
+                <button class="btn btn-outline" id="export-messages" type="button">EXPORTAR CSV</button>
+              </div>
+            </div>
+            <div class="card dashboard-table-wrap">
+              <table class="dashboard-table" id="messages-table">
+                <thead>
+                  <tr><th>Nome</th><th>E-mail</th><th>Assunto</th><th>Mensagem</th><th>Data</th></tr>
+                </thead>
+                <tbody></tbody>
+              </table>
+            </div>
+          </section>
+
+          <p class="dashboard-notice">O acesso administrativo em produção é protegido por usuário e senha. Compartilhe as credenciais apenas com pessoas autorizadas.</p>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer"><span>© 2026 <strong>ARENA GG</strong>. Painel demonstrativo.</span></footer>
+  </div>
+  <script src="app.js"></script>
+  <script src="dashboard.js"></script>
+</body>
+</html>

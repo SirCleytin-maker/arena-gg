@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#050509">
+  <title>Times | ARENA GG</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="site">
+    <header class="header">
+      <a class="logo" href="index.html">
+        <div class="logo-icon">◉</div>
+        <div class="logo-name">ARENA <span>GG</span></div>
+      </a>
+      <nav class="nav" aria-label="Navegação principal">
+        <a href="index.html">Início</a>
+        <a href="eventos.html">Eventos</a>
+        <a href="jogos.html">Jogos</a>
+        <a class="active" href="times.html">Times</a>
+        <a href="contato.html">Contato</a>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page teams-page">
+        <div class="container">
+          <div class="teams-hero">
+            <div>
+              <div class="kicker">COMUNIDADE COMPETITIVA</div>
+              <h1>Times da Arena<span class="heading-dot">.</span></h1>
+              <p class="lead">Descubra as equipes da comunidade ou crie o perfil do seu time para fazer parte da Arena GG.</p>
+            </div>
+            <div class="teams-hero-mark" aria-hidden="true">GG</div>
+          </div>
+
+          <div class="teams-layout">
+            <section class="team-create-panel card" aria-labelledby="create-team-title">
+              <div class="panel-eyebrow"><span class="live-dot"></span> NOVA EQUIPE</div>
+              <h2 id="create-team-title">Monte seu perfil</h2>
+              <p class="panel-copy">Cadastre seu time. Ele será salvo no banco de dados e aparecerá na lista da comunidade.</p>
+
+              <form id="team-form" class="team-form">
+                <div class="form-group">
+                  <label for="team-name">NOME DO TIME</label>
+                  <input id="team-name" name="name" type="text" minlength="2" maxlength="40" placeholder="Ex.: Neon Five" autocomplete="organization" required>
+                </div>
+                <div class="form-group">
+                  <label for="team-game">JOGO PRINCIPAL</label>
+                  <select id="team-game" name="game" required>
+                    <option value="" selected disabled>Escolha seu jogo</option>
+                    <option value="Valorant">Valorant</option>
+                    <option value="CS2">Counter-Strike 2</option>
+                    <option value="League of Legends">League of Legends</option>
+                    <option value="Fortnite">Fortnite</option>
+                  </select>
+                </div>
+                <div class="form-group">
+                  <label for="team-country">PAÍS</label>
+                  <input id="team-country" name="country" type="text" minlength="2" maxlength="60" value="Brasil" autocomplete="country-name" required>
+                </div>
+                <button class="btn btn-pink btn-wide team-submit" type="submit">CRIAR TIME <span aria-hidden="true">↗</span></button>
+                <p class="team-form-feedback" id="team-form-feedback" role="status" aria-live="polite"></p>
+              </form>
+              <div class="team-create-foot"><span aria-hidden="true">✦</span> Inscrição gratuita para a comunidade</div>
+            </section>
+
+            <section class="team-directory" aria-labelledby="team-directory-title">
+              <div class="team-directory-heading">
+                <div>
+                  <div class="kicker">RANKING DA COMUNIDADE</div>
+                  <h2 id="team-directory-title">Encontre sua equipe</h2>
+                </div>
+                <span class="team-count" id="team-count">Carregando times...</span>
+              </div>
+              <div class="team-search-wrap">
+                <span class="team-search-icon" aria-hidden="true">⌕</span>
+                <label class="sr-only" for="site-search">Buscar times</label>
+                <input id="site-search" type="search" placeholder="Buscar por time, jogo ou país...">
+              </div>
+              <div class="team-grid" id="team-list" aria-live="polite">
+                <article class="card team-loading">Carregando equipes da comunidade...</article>
+              </div>
+              <p class="team-empty" id="team-empty" hidden>Nenhum time encontrado. Tente outra busca ou cadastre sua equipe.</p>
+            </section>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="footer">
+      <span>© 2026 <strong>ARENA GG</strong>. Projeto Integrador.</span>
+      <span>Competição • Comunidade • Esports</span>
+    </footer>
+  </div>
+  <script src="app.js"></script>
+</body>
+</html>

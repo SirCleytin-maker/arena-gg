@@ -1,0 +1,17 @@
+services:
+  - type: web
+    name: arena-gg
+    runtime: node
+    plan: free
+    buildCommand: npm ci
+    startCommand: npm start
+    healthCheckPath: /health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATABASE_URL
+        sync: false
+      - key: ARENA_ADMIN_USER
+        sync: false
+      - key: ARENA_ADMIN_PASSWORD
+        sync: false
